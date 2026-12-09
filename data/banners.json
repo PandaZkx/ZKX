@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-22T06:41:07Z",
+  "updated": "2026-12-09T20:47:49Z",
   "banners": [
     {
       "id": "perm-covenant",
@@ -72,6 +72,16 @@
       "end": null,
       "title": "Bunny Girl♥Lineup",
       "note": "Nouvelle héroïne. Date attendue (pas encore officielle) ; taux et garantie pas encore annoncés."
+    },
+    {
+      "kind": "mystic",
+      "hero": "Psyche",
+      "art": null,
+      "start": "2026-12-10T03:00:00Z",
+      "end": "2027-01-07T02:59:00Z",
+      "src": "https://epic7db.com/news/1210-thu-version-88-1st-update-content",
+      "id": "mystic-psyche-20261210",
+      "note": ""
     }
   ],
   "seen": [
@@ -80,6 +90,7 @@
     "108-thu-update-content",
     "11-thu-update-content",
     "115-thu-update-content",
+    "1210-thu-version-88-1st-update-content",
     "1218-thu-update-content",
     "122-thu-update-content",
     "1225-thu-update-content",
