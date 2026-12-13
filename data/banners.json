@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T20:47:49Z",
+  "updated": "2026-12-13T13:20:12Z",
   "banners": [
     {
       "id": "perm-covenant",
@@ -40,27 +40,6 @@
       "start": "2026-11-05T03:00:00Z",
       "end": "2026-11-26T02:59:00Z",
       "note": "Le perso rejoint ensuite l'invocation d'alliance (et donc la wish list)."
-    },
-    {
-      "id": "limited-mei-lin-20261008",
-      "kind": "collab",
-      "manual": true,
-      "hero": "Mei Lin",
-      "art": "Flame Dragon's Jewel",
-      "start": "2026-10-08T03:00:00Z",
-      "end": "2026-10-29T02:59:00Z",
-      "note": "Collab Chaos Zero Nightmare.",
-      "src": "https://epic7db.com/news/mei-lin-flame-dragons-jewel-limited-drop-rate-up"
-    },
-    {
-      "kind": "mystic",
-      "hero": "Successor Taeyou",
-      "art": null,
-      "start": "2026-10-08T03:00:00Z",
-      "end": "2026-10-29T02:59:00Z",
-      "src": "https://epic7db.com/news/108-thu-update-content",
-      "id": "mystic-successor-taeyou-20261008",
-      "note": ""
     },
     {
       "id": "lineup-bunny-girl-maid-cecilia-20261126",
